@@ -1,0 +1,28 @@
+
+[
+  {
+    "id": "cat1",
+    "name": "Fruits & Vegetables",
+    "icon": "fa-apple-whole"
+  },
+  {
+    "id": "cat2",
+    "name": "Bakery",
+    "icon": "fa-bread-slice"
+  },
+  {
+    "id": "cat3",
+    "name": "Dairy",
+    "icon": "fa-glass-water"
+  },
+  {
+    "id": "cat4",
+    "name": "Meat",
+    "icon": "fa-drumstick-bite"
+  },
+  {
+    "id": "cat5",
+    "name": "Frozen",
+    "icon": "fa-snowflake"
+  }
+]

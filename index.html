@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Ghar Tak - Grocery Delivery</title>
+
+  <!-- Ionic Styles -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+    :root {
+      --ion-font-family: 'Inter', sans-serif;
+      --ion-color-primary: #FFEB3B;
+      --ion-color-primary-contrast: #000000;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    
+    ion-content {
+      --background: #ffffff;
+    }
+    
+    ion-button {
+      --box-shadow: none;
+      font-weight: 800;
+      text-transform: none;
+    }
+
+    .custom-shadow {
+      box-shadow: 0 10px 30px -10px rgba(0,0,0,0.1);
+    }
+
+    /* Fixed bottom spacing for navigation */
+    .pb-safe-nav {
+      padding-bottom: 100px;
+    }
+
+    .animate-fade-in {
+      animation: fadeIn 0.3s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "zone.js": "https://esm.sh/zone.js@^0.16.0",
+    "@angular/platform-browser": "https://esm.sh/@angular/platform-browser@^21.1.2",
+    "@angular/common/": "https://esm.sh/@angular/common@^21.1.2/",
+    "@angular/router": "https://esm.sh/@angular/router@^21.1.2",
+    "@angular/core": "https://esm.sh/@angular/core@^21.1.2",
+    "@angular/common": "https://esm.sh/@angular/common@^21.1.2",
+    "@angular/forms": "https://esm.sh/@angular/forms@^21.1.2",
+    "rxjs": "https://esm.sh/rxjs@^7.8.2",
+    "rxjs/": "https://esm.sh/rxjs@^7.8.2/",
+    "@ionic/angular": "https://esm.sh/@ionic/angular@^8.7.17",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>

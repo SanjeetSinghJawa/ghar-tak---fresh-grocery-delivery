@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": "1",
+    "name": "Apple",
+    "price": 2.00,
+    "image": "https://picsum.photos/seed/apple/200/200",
+    "category": "Fruits & Vegetables",
+    "unit": "kg"
+  },
+  {
+    "id": "2",
+    "name": "Banana",
+    "price": 2.00,
+    "image": "https://picsum.photos/seed/banana/200/200",
+    "category": "Fruits & Vegetables",
+    "unit": "dozen"
+  },
+  {
+    "id": "3",
+    "name": "Broccoli",
+    "price": 2.00,
+    "image": "https://picsum.photos/seed/broccoli/200/200",
+    "category": "Fruits & Vegetables",
+    "unit": "kg"
+  },
+  {
+    "id": "4",
+    "name": "Whole Bread",
+    "price": 1.50,
+    "image": "https://picsum.photos/seed/bread/200/200",
+    "category": "Bakery",
+    "unit": "loaf"
+  },
+  {
+    "id": "5",
+    "name": "Fresh Milk",
+    "price": 3.20,
+    "image": "https://picsum.photos/seed/milk/200/200",
+    "category": "Dairy",
+    "unit": "liter"
+  },
+  {
+    "id": "6",
+    "name": "Greek Yogurt",
+    "price": 4.50,
+    "image": "https://picsum.photos/seed/yogurt/200/200",
+    "category": "Dairy",
+    "unit": "cup"
+  }
+]

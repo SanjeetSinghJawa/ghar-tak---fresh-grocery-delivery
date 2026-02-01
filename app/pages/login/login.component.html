@@ -1,0 +1,47 @@
+
+<ion-content [fullscreen]="true">
+  <div class="min-h-screen bg-white px-8 pt-24 flex flex-col items-center">
+    <!-- Centered Logo and Brand Name -->
+    <div class="flex flex-col items-center mb-16 text-center">
+      <div class="bg-green-700 rounded-3xl p-3 w-20 h-20 flex items-center justify-center shadow-xl mb-4">
+         <i class="fa-solid fa-basket-shopping text-white text-4xl"></i>
+      </div>
+      <h2 class="text-4xl font-black text-green-900 tracking-tighter">Ghar Tak</h2>
+    </div>
+
+    <div class="w-full max-w-sm">
+      <h1 class="text-3xl font-black text-gray-900 mb-10">Login</h1>
+
+      <div class="space-y-4 mb-6">
+        <input
+          type="text"
+          placeholder="Email or phone number"
+          [(ngModel)]="email"
+          class="w-full p-5 bg-white border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-yellow-400 font-medium shadow-sm transition-all"
+        />
+        <input
+          type="password"
+          placeholder="Password"
+          [(ngModel)]="password"
+          class="w-full p-5 bg-white border border-gray-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-yellow-400 font-medium shadow-sm transition-all"
+        />
+      </div>
+
+      <button class="text-sm text-gray-400 font-bold mb-12 hover:text-gray-600 transition-colors">Forgot password?</button>
+
+      <ion-button
+        expand="block"
+        (click)="onLogin()"
+        class="h-16 mb-10 shadow-lg"
+        style="--background: #FFEB3B; --color: #000; --border-radius: 18px; font-weight: 900; font-size: 1.2rem;"
+      >
+        Login
+      </ion-button>
+
+      <div class="flex items-center gap-1 justify-center text-gray-600 font-medium">
+        <span>Don't have an account?</span>
+        <button (click)="goToSignup()" class="font-black text-gray-900 hover:text-green-800 transition-colors">Sign up</button>
+      </div>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,29 @@
+
+<nav class="fixed bottom-0 left-0 right-0 bg-white px-8 py-5 flex justify-between items-center z-[999] border-t border-gray-50 shadow-lg">
+  <button
+    (click)="navigate('/home')"
+    class="flex flex-col items-center gap-1 transition-all"
+    [ngClass]="activeRoute === '/home' ? 'text-green-600' : 'text-gray-300'"
+  >
+    <i class="fa-solid fa-house text-2xl"></i>
+    <span class="text-[10px] font-bold">Home</span>
+  </button>
+
+  <button
+    (click)="navigate('/orders')"
+    class="flex flex-col items-center gap-1 transition-all"
+    [ngClass]="activeRoute === '/orders' ? 'text-green-600' : 'text-gray-300'"
+  >
+    <i class="fa-solid fa-rectangle-list text-2xl"></i>
+    <span class="text-[10px] font-bold">Orders</span>
+  </button>
+
+  <button
+    (click)="navigate('/account')"
+    class="flex flex-col items-center gap-1 transition-all"
+    [ngClass]="activeRoute === '/account' ? 'text-green-600' : 'text-gray-300'"
+  >
+    <i class="fa-solid fa-user text-2xl"></i>
+    <span class="text-[10px] font-bold">Account</span>
+  </button>
+</nav>
